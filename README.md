@@ -154,7 +154,7 @@ The results demonstrate that GPU acceleration can provide performance benefits f
 
 ## Author
 
-**Manobala R**
+**Mohamed Abrar M**
 
 B.Tech – Artificial Intelligence and Data Science
 
