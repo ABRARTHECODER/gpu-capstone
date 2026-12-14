@@ -1,0 +1,3 @@
+Dataset_Size,Processor,Median_Time_ms
+100000,CPU,4.35965
+100000,NVIDIA Tesla T4 GPU,2.02256
